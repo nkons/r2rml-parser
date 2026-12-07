@@ -4,7 +4,7 @@ An R2RML implementation that can export relational database contents as RDF grap
 
 For more information, please see the [wiki](https://github.com/nkons/r2rml-parser/wiki).
 
-Please send any feedback or questions to [nkons@live.com](mailto:nkons@live.com), or [open a new issue](https://github.com/nkons/r2rml-parser/issues). Happy to discuss how to get value from your data.
+Please send any feedback or questions by [opening a new issue](https://github.com/nkons/r2rml-parser/issues), or get in touch via [nkons.github.io](https://nkons.github.io). Happy to discuss how to get value from your data.
 
 If you use R2RML Parser, please cite it in your publications as follows:
 ```bibtex
